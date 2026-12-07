@@ -4,7 +4,9 @@ import ActiveReaderPlaceholderPreview from '@components/preview/h5peditor-active
 import Dictionary from '@services/dictionary.js';
 import Util from '@services/util.js';
 import {
-  findParentLibrary, findInstance, findField
+  findParentLibrary,
+  findInstance,
+  findField
 } from '@services/util-h5p.js';
 
 /** Class for ActiveReader Placeholder H5P widget */
@@ -106,7 +108,8 @@ export default class ActiveReaderPlaceholder {
 
     // Listen for delete call
     H5P.externalDispatcher.on(
-      'H5PEditor.ActiveReaderPlaceholder:deleteHidden', () => {
+      'H5PEditor.ActiveReaderPlaceholder:deleteHidden',
+      () => {
         this.preview.deleteHidden();
         this.preview.updateInstances({ force: true });
       }
@@ -128,7 +131,10 @@ export default class ActiveReaderPlaceholder {
   initialize() {
     // Instantiate original field
     this.fieldInstance = new H5PEditor.widgets[this.field.type](
-      this.parent, this.field, this.params, this.setValue
+      this.parent,
+      this.field,
+      this.params,
+      this.setValue
     );
     this.fieldInstance.appendTo(H5P.jQuery(document.createElement('div')));
     this.children.push(this.fieldInstance);
@@ -411,11 +417,13 @@ export default class ActiveReaderPlaceholder {
     const color = Color(this.colorSelectorInstance.params);
 
     this.chapterTitleBar.style.setProperty(
-      '--title-background', color.hex()
+      '--title-background',
+      color.hex()
     );
 
     this.chapterTitleBar.style.setProperty(
-      '--title-border-color', color.darken(0.2).hex()
+      '--title-border-color',
+      color.darken(0.2).hex()
     );
 
     this.chapterTitleBar.style.setProperty(
@@ -491,5 +499,12 @@ export default class ActiveReaderPlaceholder {
 
 /** @constant {string[]} DEFAULT_LAYOUTS Default layout values. */
 ActiveReaderPlaceholder.DEFAULT_LAYOUTS = [
-  '1', '2', '1-1', '1-2', '2-1', '3', '1-3', '3-1'
+  '1',
+  '2',
+  '1-1',
+  '1-2',
+  '2-1',
+  '3',
+  '1-3',
+  '3-1'
 ];

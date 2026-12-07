@@ -175,7 +175,9 @@ export default class FocusTrap {
     this.updateFocusableElements();
 
     this.params.trapElement.addEventListener(
-      'keydown', this.handleKeydownEvent, true
+      'keydown',
+      this.handleKeydownEvent,
+      true
     );
 
     this.currentFocusElement = null;

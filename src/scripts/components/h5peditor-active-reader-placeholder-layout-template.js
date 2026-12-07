@@ -347,7 +347,8 @@ export default class LayoutTemplate {
           .reduce((sum, current) => sum + Number(current), i);
 
         highestHeight = Math.max(
-          highestHeight, this.buttons[id].getInstanceHeight()
+          highestHeight,
+          this.buttons[id].getInstanceHeight()
         );
       }
 

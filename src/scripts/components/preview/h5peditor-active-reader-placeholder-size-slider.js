@@ -32,7 +32,8 @@ export default class ActiveReaderPlaceholderSizeSlider {
       this.dom.setAttribute('aria-controls', this.params.aria.controls);
     }
     this.dom.setAttribute(
-      'aria-label', this.params.dictionary.get('a11y.sizeSliderLabel')
+      'aria-label',
+      this.params.dictionary.get('a11y.sizeSliderLabel')
     );
 
     this.dom.addEventListener('keydown', (event) => {

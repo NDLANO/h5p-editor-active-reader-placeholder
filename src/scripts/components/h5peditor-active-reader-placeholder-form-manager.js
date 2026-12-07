@@ -96,8 +96,8 @@ export default class FormManager extends H5P.EventDispatcher {
       this.params.dictionary.get('l10n.delete'),
       () => {
         this.deleteDialog.show();
-      })
-    );
+      }
+    ));
 
     // Create 'Done' button
     this.formButtons.appendChild(this.createButton(
@@ -109,8 +109,8 @@ export default class FormManager extends H5P.EventDispatcher {
         if (this.formTargets.length > 1) {
           this.closeForm();
         }
-      })
-    );
+      }
+    ));
 
     // Footer form buttons
     this.footerFormButtons.appendChild(this.createButton(
@@ -122,16 +122,16 @@ export default class FormManager extends H5P.EventDispatcher {
         if (this.formTargets.length > 1) {
           this.closeForm();
         }
-      })
-    );
+      }
+    ));
 
     this.footerFormButtons.appendChild(this.createButton(
       'delete',
       this.params.dictionary.get('l10n.delete'),
       () => {
         this.deleteDialog.show();
-      })
-    );
+      }
+    ));
 
     // Check if we should add the fullscreen button
     if (this.isMainLibrary && H5PEditor.semiFullscreen !== undefined) {
@@ -427,14 +427,16 @@ export default class FormManager extends H5P.EventDispatcher {
     if (isInFullscreen) {
       // We are entering fullscreen mode
       element.setAttribute(
-        'aria-label', H5PEditor.t('core', 'exitFullscreenButtonLabel')
+        'aria-label',
+        H5PEditor.t('core', 'exitFullscreenButtonLabel')
       );
       element.classList.add('form-manager-exit');
     }
     else {
       // We are exiting fullscreen mode
       element.setAttribute(
-        'aria-label', H5PEditor.t('core', 'enterFullscreenButtonLabel')
+        'aria-label',
+        H5PEditor.t('core', 'enterFullscreenButtonLabel')
       );
       element.classList.remove('form-manager-exit');
     }
@@ -691,7 +693,8 @@ export default class FormManager extends H5P.EventDispatcher {
     this.manager.formBreadcrumb.appendChild(this.titles.breadcrumb);
 
     this.manager.formBreadcrumbMenu.insertBefore(
-      this.titles.menu, this.manager.formBreadcrumbMenu.firstChild
+      this.titles.menu,
+      this.manager.formBreadcrumbMenu.firstChild
     );
 
     // Show our buttons

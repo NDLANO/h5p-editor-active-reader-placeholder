@@ -320,8 +320,8 @@ export default class ActiveReaderPlaceholderPreview {
       { params: this.params.params[placeholderId]?.content } :
       { params: {
         library: 'H5P.notset 1.0',
-        metadata: { title: '-' } }
-      };
+        metadata: { title: '-' }
+      }};
 
     this.formManager.openForm(libraryField, form, null, title);
 
@@ -346,8 +346,8 @@ export default class ActiveReaderPlaceholderPreview {
             break;
           }
           else if (classList.some(
-            (className) => className.indexOf('cke') === 0)
-          ) {
+            (className) => className.indexOf('cke') === 0
+          )) {
             passepartoutNeedsResize = true;
             break;
           }
@@ -360,7 +360,8 @@ export default class ActiveReaderPlaceholderPreview {
         }
       });
       this.libraryFieldObserver.observe(
-        libraryContentField, { childList: true, subtree: true }
+        libraryContentField,
+        { childList: true, subtree: true }
       );
     }
 
@@ -483,7 +484,8 @@ export default class ActiveReaderPlaceholderPreview {
       verticalAlignment: field.verticalAlignment
     });
     this.layoutTemplate.setButtonContentHidden(
-      id, this.params.params[id].isHidden
+      id,
+      this.params.params[id].isHidden
     );
   }
 
