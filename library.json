@@ -54,7 +54,7 @@
     {
       "machineName": "H5P.QuestionSet",
       "majorVersion": 1,
-      "minorVersion": 20
+      "minorVersion": 21
     },
     {
       "machineName": "H5P.Questionnaire",
@@ -84,7 +84,7 @@
     {
       "machineName": "H5P.InteractiveVideo",
       "majorVersion": 1,
-      "minorVersion": 26
+      "minorVersion": 28
     },
     {
       "machineName": "H5P.ImageSlider",
@@ -119,7 +119,7 @@
     {
       "machineName": "H5P.Essay",
       "majorVersion": 1,
-      "minorVersion": 5
+      "minorVersion": 6
     },
     {
       "machineName": "H5P.DragText",
@@ -164,7 +164,7 @@
     {
       "machineName": "H5P.CoursePresentation",
       "majorVersion": 1,
-      "minorVersion": 25
+      "minorVersion": 26
     },
     {
       "machineName": "H5P.Collage",
@@ -194,7 +194,7 @@
     {
       "machineName": "H5P.Agamotto",
       "majorVersion": 1,
-      "minorVersion": 6
+      "minorVersion": 7
     },
     {
       "machineName": "H5P.Accordion",
@@ -235,6 +235,21 @@
       "machineName": "H5P.VocabularyDrill",
       "majorVersion": 1,
       "minorVersion": 0
+    },
+    {
+      "machineName": "H5P.CategoryTask",
+      "majorVersion": 0,
+      "minorVersion": 7
+    },
+    {
+      "machineName": "H5P.OrderPriority",
+      "majorVersion": 0,
+      "minorVersion": 11
+    },
+    {
+      "machineName": "H5P.SequenceProcess",
+      "majorVersion": 1,
+      "minorVersion": 7
     }
   ]
 }
